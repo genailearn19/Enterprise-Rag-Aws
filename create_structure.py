@@ -66,6 +66,5 @@ def create_structure():
     print(f"Total folders: {len(folders)}")
     print(f"Total files: {len(files)}")
 
-
 if __name__ == "__main__":
     create_structure()
